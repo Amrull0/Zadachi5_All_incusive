@@ -1,0 +1,10 @@
+D:\Проект. и раз\ZD5_All_inclusive\ZD5_All_inclusive\obj\Debug\ZD5_All_inclusive.csproj.AssemblyReference.cache
+D:\Проект. и раз\ZD5_All_inclusive\ZD5_All_inclusive\obj\Debug\ZD5_All_inclusive.Properties.Resources.resources
+D:\Проект. и раз\ZD5_All_inclusive\ZD5_All_inclusive\obj\Debug\ZD5_All_inclusive.csproj.GenerateResource.cache
+D:\Проект. и раз\ZD5_All_inclusive\ZD5_All_inclusive\obj\Debug\ZD5_All_inclusive.csproj.CoreCompileInputs.cache
+D:\Проект. и раз\ZD5_All_inclusive\ZD5_All_inclusive\bin\Debug\ZD5_All_inclusive.exe.config
+D:\Проект. и раз\ZD5_All_inclusive\ZD5_All_inclusive\bin\Debug\ZD5_All_inclusive.exe
+D:\Проект. и раз\ZD5_All_inclusive\ZD5_All_inclusive\bin\Debug\ZD5_All_inclusive.pdb
+D:\Проект. и раз\ZD5_All_inclusive\ZD5_All_inclusive\obj\Debug\ZD5_All_inclusive.exe
+D:\Проект. и раз\ZD5_All_inclusive\ZD5_All_inclusive\obj\Debug\ZD5_All_inclusive.pdb
+D:\Проект. и раз\ZD5_All_inclusive\ZD5_All_inclusive\obj\Debug\ZD5_All_inclusive.exe.config
